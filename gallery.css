@@ -54,7 +54,7 @@ header {
 
 nav {
     display: inline-block;
-      float: right;
+    float: right;
     margin-top: 8px;
 }
 
@@ -70,38 +70,175 @@ nav a:hover {
     color: #c5d6a0;
 }
 
-.products-section {
-    padding: 50px 40px;
-    direction: rtl;
+div.social {
+    width: 75px;
+    height: 280px;
+    background-color: #b9b9b97c;
+    position: fixed;
+    top: calc(50% - 280px/2);
+    left: -75px;
+    border-radius: 0 15px 15px 0;
+    text-align: center;
+    box-sizing: border-box;
+    transition: all 200ms linear;
+    z-index: +10;
+}
+
+div.social:hover {
+    left: 0;
+}
+
+div.social>p.arrow {
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    right: -35px;
+    bottom: 5px;
+    text-align: center;
+    font-family: cursive;
+    font-size: 15px;
+    line-height: 30px;
+    color: #727b52;
+}
+
+div.social>p {
+    display: block;
+    width: 50px;
+    height: 50px;
+    margin: 15px auto;
+    font-size: 30px;
+    text-align: center;
+    line-height: 35px;
+}
+
+
+.fa-telegram {
+    color: rgba(30, 30, 162, 0.899);
+    transition: 0.4s;
+}
+
+.fa-telegram:hover {
+    transform: translateY(-8px) scale(1.08);
+}
+
+.fa-whatsapp {
+    color: darkgreen;
+    transition: 0.4s;
+}
+
+.fa-whatsapp:hover {
+    transform: translateY(-8px) scale(1.08);
+}
+
+.fa-instagram {
+    color: #96153adb;
+    transition: 0.4s;
+}
+
+.fa-instagram:hover {
+    transform: translateY(-8px) scale(1.08);
+}
+
+.fa-youtube {
+    color: crimson;
+    transition: 0.4s;
+}
+
+.fa-youtube:hover {
+    transform: translateY(-8px) scale(1.08);
+}
+
+.offroad-section {
+    width: 100%;
+    padding: 100px 0;
+    color: #eeeeee;
     text-align: center;
 }
 
-.products-section h2 {
-    color: #ffffff;
-    font-size: 32px;
-    margin-bottom: 10px;
+
+.intro {
+    width: 75%;
+    margin: 0 auto 100px auto;
 }
 
-.products-section > p {
-    color: #fffefe;
-    margin-bottom: 40px;
+.subtitle {
+    color: #89916c;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+.intro h1 {
+    font-size: 50px;
+    color: #d0d0d0;
+    letter-spacing: 4px;
+    margin: 20px 0;
+}
+
+.intro p {
+    font-size: 17px;
+    line-height: 2;
+    color: #c1c1c1;
+    max-width: 850px;
+    margin: 15px auto;
+}
+
+.adventure-shop {
+    width: 100%;
+    padding: 70px 0;
+    overflow: hidden;
+}
+
+.shop-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.shop-title h1 {
+    color: #a3a98a;
+    font-size: 35px;
+    letter-spacing: 4px;
+}
+
+.shop-title p {
+    color: #bdbdbd;
+    font-size: 15px;
 }
 
 .products-container {
     width: 100%;
-    text-align: center;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    padding: 20px 30px 35px;
+    box-sizing: border-box;
+}
+
+.products-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.products-container::-webkit-scrollbar-track {
+    background: #343a32;
+}
+
+.products-container::-webkit-scrollbar-thumb {
+    background: #858c68;
+    border-radius: 10px;
 }
 
 .product-card {
+    width: 280px;
+    height: 350px;
     display: inline-block;
     vertical-align: top;
     position: relative;
-    width: 22%;
-    height: 300px;
-    margin: 10px;
     overflow: hidden;
+    margin-right: 20px;
     border-radius: 12px;
-    background-color: #222;
+    background-color: #333a32;
     cursor: pointer;
 }
 
@@ -109,25 +246,23 @@ nav a:hover {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: 0.4s;
     display: block;
+    transition: 0.5s;
 }
 
 .product-info {
+    width: 100%;
+    height: 100%;
     position: absolute;
     top: 0;
     left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(25, 39, 27, 0.93);
-    color: white;
-    padding: 25px 15px;
     box-sizing: border-box;
-
-    transform: translateX(-100%);
-    transition: 0.5s ease;
-
+    padding: 55px 22px;
+    background-color: rgba(35, 43, 34, 0.94);
+    white-space: normal;
     text-align: center;
+    transform: translateX(-101%);
+    transition: transform 0.6s ease;
 }
 
 .product-card:hover .product-info {
@@ -138,62 +273,252 @@ nav a:hover {
     transform: scale(1.08);
 }
 
-.product-info h3 {
-    color: #d7b56d;
-    font-size: 19px;
-    margin-top: 35px;
-    margin-bottom: 20px;
+.product-info h2 {
+    color: #c0c69d;
+    font-size: 23px;
+    margin-bottom: 25px;
 }
 
 .product-info p {
+    color: #eeeeee;
     font-size: 14px;
+
     line-height: 2;
-    color: #eee;
 }
 
 .product-info span {
     display: block;
-    color: #e0bd72;
-    font-size: 17px;
+
+    color: #d5bd91;
+    font-size: 16px;
     font-weight: bold;
-    margin-top: 20px;
+
+    margin: 25px 0;
 }
 
 .product-info a {
     display: inline-block;
-    margin-top: 25px;
-    padding: 10px 25px;
-    background-color: #a67c3d;
-    color: white;
     text-decoration: none;
-    border-radius: 6px;
+    background-color: #b5a078;
+    color: #22251f;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 14px;
     transition: 0.3s;
 }
 
 .product-info a:hover {
-    background-color: #d0a65e;
+    background-color: #d1c19d;
 }
 
-.text{
-    width: 50%;
-    font-family: cursive;
-    font-size: 23px;
-    color: white;
-    margin-left: 400px;
-    text-align: center;
-}
-
-footer {
+.offroad-cars {
     width: 100%;
-    padding: 20px;
+    padding: 70px 0;
+    overflow: hidden;
+}
 
+.cars-title {
     text-align: center;
+    margin-bottom: 50px;
+}
 
-    background: rgba(0, 0, 0, 0.5);
+.cars-title h1 {
+    color: #a3a98a;
+    font-size: 35px;
+    letter-spacing: 4px;
+}
 
-    border-top: 1px solid rgba(255, 255, 255, 0.2);
+.cars-title p {
+    color: #bdbdbd;
+    font-size: 15px;
+}
 
-    font-size: 19px;
-    line-height: 1.7;
+.cars-container {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    padding: 20px 30px 35px;
+    box-sizing: border-box;
+}
 
+.cars-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.cars-container::-webkit-scrollbar-track {
+    background: #343a32;
+}
+
+.cars-container::-webkit-scrollbar-thumb {
+    background: #858c68;
+    border-radius: 10px;
+}
+
+.car-card {
+    width: 280px;
+    height: 350px;
+    display: inline-block;
+    vertical-align: top;
+    position: relative;
+    overflow: hidden;
+    margin-right: 20px;
+    border-radius: 12px;
+    background-color: #333a32;
+    cursor: pointer;
+}
+
+.car-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.5s;
+}
+
+.car-info {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+    padding: 45px 20px;
+    background-color: rgba(35, 43, 34, 0.94);
+    white-space: normal;
+    text-align: center;
+    transform: translateX(-101%);
+    transition: transform 0.6s ease;
+}
+
+.car-card:hover .car-info {
+    transform: translateX(0);
+}
+
+.car-card:hover img {
+    transform: scale(1.08);
+}
+
+.car-info h2 {
+    color: #c0c69d;
+    font-size: 21px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid #858c68;
+    padding-bottom: 15px;
+}
+
+.car-info p {
+    color: #eeeeee;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.car-info span {
+    display: block;
+    color: #d5bd91;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.car-info a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #b5a078;
+    color: #22251f;
+    padding: 11px 20px;
+    border-radius: 5px;
+    font-size: 13px;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+.car-info a:hover {
+    background-color: #d1c19d;
+}
+
+.main-footer {
+    width: 100%;
+    background: rgba(10, 20, 12, 0.5);
+    padding-top: 55px;
+    color: #cccccc;
+    margin-bottom: -500px;
+    border-top: 2px solid #747d55;
+}
+
+.footer-container {
+    width: 90%;
+    margin: auto;
+    text-align: center;
+}
+
+.footer-column {
+    width: 30%;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0 1%;
+    text-align: left;
+    box-sizing: border-box;
+    padding: 10px 20px;
+}
+
+.footer-column h2 {
+    color: #a3aa82;
+    font-size: 20px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #555c43;
+    padding-bottom: 15px;
+}
+
+.footer-column p {
+    color: #bdbdbd;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.footer-column a {
+    display: block;
+    color: #bdbdbd;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.footer-column a:hover {
+    color: #a5ae7b;
+    padding-left: 8px;
+}
+
+.footer-images {
+    width: 100%;
+    white-space: nowrap;
+}
+
+.footer-images img {
+    width: 47%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 7px;
+    margin-right: 2%;
+    transition: 0.4s;
+}
+
+.footer-images img:hover {
+    transform: scale(1.05);
+}
+
+.footer-bottom {
+    width: 100%;
+    background: rgba(10, 20, 12, 0.5);
+    text-align: center;
+    padding: 18px 0;
+    margin-top: 45px;
+    border-top: 1px solid #393e32;
+}
+
+.footer-bottom p {
+    color: #858b7b;
+    font-size: 12px;
+    letter-spacing: 2px;
 }
